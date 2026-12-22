@@ -45,7 +45,7 @@ This is an independent project. It is not made or endorsed by Paystack.
 ## Install
 
 ```sh
-npm install github:Ibeneme/paystack-verify
+npm install paystack-verify
 ```
 
 No dependencies. TypeScript types are included. Needs Node.js 20 or newer.
