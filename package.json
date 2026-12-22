@@ -1,0 +1,42 @@
+{
+  "name": "paystack-verify",
+  "version": "0.1.0",
+  "description": "Checks that a webhook really came from Paystack, and keeps repeats from being handled twice.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "paystack",
+    "webhook",
+    "signature",
+    "hmac",
+    "express",
+    "nextjs",
+    "payments",
+    "nigeria"
+  ],
+  "author": "Ibeneme Ikenna",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ibeneme/paystack-verify.git"
+  },
+  "bugs": "https://github.com/Ibeneme/paystack-verify/issues",
+  "homepage": "https://github.com/Ibeneme/paystack-verify#readme"
+}
